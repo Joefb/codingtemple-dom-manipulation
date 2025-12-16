@@ -1,2 +1,59 @@
 # codingtemple-dom-manipulation
-Homework: Create an interactive profile card that demonstrates DOM manipulation techniques
+
+### **Objective**
+
+Create an interactive profile card that demonstrates DOM manipulation techniques including content updates, styling changes, and dynamic element creation.
+
+### **Setup**
+
+Create two files: profile\_card.html and profile\_card.js
+
+### **HTML Structure**
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card Builder</title>
+    <style>
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .profile-card { 
+            border: 2px solid #333; 
+            padding: 20px; 
+            margin: 20px 0; 
+            border-radius: 10px;
+            text-align: center;
+        }
+        .profile-card img { 
+            width: 150px; 
+            height: 150px; 
+            border-radius: 50%; 
+            object-fit: cover;
+        }
+        .controls { margin: 20px 0; }
+        .controls input, .controls button { 
+            margin: 5px; 
+            padding: 8px; 
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Profile Card Builder</h1>
+        
+        <div class="controls">
+            <input type="text" id="name-input" placeholder="Enter name">
+            <input type="text" id="title-input" placeholder="Enter job title">
+            <input type="text" id="bio-input" placeholder="Enter bio">
+            <button id="update-card">Update Card</button>
+            <button id="toggle-theme">Toggle Theme</button>
+        </div>
+        
+        <div id="profile-card" class="profile-card">
+            <img id="profile-image" src="https://via.placeholder.com/150" alt="Profile Image">
+            <h2 id="profile-name">Your Name</h2>
