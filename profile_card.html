@@ -6,10 +6,11 @@
     <title>Profile Card Builder</title>
     <style>
         .container { max-width: 600px; margin: 0 auto; padding: 20px; }
-        .profile-card { 
-            border: 2px solid #333; 
-            padding: 20px; 
-            margin: 20px 0; 
+        .profile-card {
+            border: 2px solid #333;
+            padding: 20px;
+            margin: 20px 0;
+            margin-top: 5px;
             border-radius: 10px;
             text-align: center;
         }
@@ -39,6 +40,10 @@
             <input type="text" id="bio-input" placeholder="Enter bio">
             <button id="update-card">Update Card</button>
             <button id="toggle-theme">Toggle Theme</button>
+        </div>
+
+        <div class="counter-div">
+            <span>You have updated your profile <span id="profile-counter">0</span> times.</span>
         </div>
         
         <div id="profile-card" class="profile-card">

@@ -13,8 +13,17 @@
 //     <p id="profile-bio">Your bio goes here...</p>
 // </div>
 
+// <div class="counter-div">
+//     <span>Profile Update Counter:</span>
+//     <span id="profile-counter">0</span>
+// </div>
+
 const updateButton = document.getElementById('update-card');
 const toggelThemeButton = document.getElementById('toggle-theme');
+
+// Set up counter and cast to int
+let updateCounter = document.querySelector('#profile-counter');
+let count = parseInt(updateCounter.textContent, 10);
 
 // Add listener for update button
 updateButton.addEventListener('click', () => {
@@ -43,6 +52,10 @@ updateButton.addEventListener('click', () => {
   profileName.textContent = profile.name;
   profileTitle.textContent = profile.title;
   profileBio.textContent = profile.bio;
+
+  // Increment counter and update field
+  count += 1;
+  updateCounter.textContent = count;
 
   // Clear inputs
   document.querySelector('#name-input').value = '';
