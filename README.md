@@ -42,6 +42,7 @@ Create two files: profile\_card.html and profile\_card.js
         .hidden { display: none; }
     </style>
 </head>
+
 <body>
     <div class="container">
         <h1>Profile Card Builder</h1>
@@ -57,3 +58,35 @@ Create two files: profile\_card.html and profile\_card.js
         <div id="profile-card" class="profile-card">
             <img id="profile-image" src="https://via.placeholder.com/150" alt="Profile Image">
             <h2 id="profile-name">Your Name</h2>
+            <h3 id="profile-title">Your Title</h3>
+              <p id="profile-bio">Your bio goes here...</p>
+          </div>
+        </div>
+      
+      <script src="profile_card.js"></script>
+ </body>
+</html>
+```
+
+### JavaScript Requirements
+
+Your profile_card.js file should implement the following functionality:
+
+1. **Update Card Content (15 minutes)**
+
+- When "Update Card" is clicked, update the name, title, and bio with input values
+- Use textContent or innerText for safe text updates
+- Clear input fields after updating
+- Handle empty inputs gracefully
+
+1. **Theme Toggle (10 minutes)**
+
+- Toggle between light and dark themes when "Toggle Theme" is clicked
+- Use CSS classes or direct style manipulation
+- Update background color, text color, and border color
+
+1. **Update Counter (5 minutes)**
+
+- Add a counter showing how many times the card has been updated
+- Display the counter below the bio
+- Only show the counter after the first update
