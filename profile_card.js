@@ -31,7 +31,7 @@ updateButton.addEventListener('click', () => {
   // Declare profile object to store inputs
   const profile = {
     name: document.querySelector('#name-input').value,
-    title: document.querySelector('#title-input').value, 
+    title: document.querySelector('#title-input').value,
     bio: document.querySelector('#bio-input').value
   }
 
@@ -63,3 +63,7 @@ updateButton.addEventListener('click', () => {
   document.querySelector('#bio-input').value = '';
 
 });
+
+toggelThemeButton.addEventListener('click', () => {
+  document.body.classList.toggle('dark-theme');
+})
