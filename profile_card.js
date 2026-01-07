@@ -1,23 +1,3 @@
-// <div class="controls">
-//     <input type="text" id="name-input" placeholder="Enter name">
-//     <input type="text" id="title-input" placeholder="Enter job title">
-//     <input type="text" id="bio-input" placeholder="Enter bio">
-//     <button id="update-card">Update Card</button>
-//     <button id="toggle-theme">Toggle Theme</button>
-// </div>
-//
-// <div id="profile-card" class="profile-card">
-//     <img id="profile-image" src="https://via.placeholder.com/150" alt="Profile Image">
-//     <h2 id="profile-name">Your Name</h2>
-//     <h3 id="profile-title">Your Title</h3>
-//     <p id="profile-bio">Your bio goes here...</p>
-// </div>
-
-// <div class="counter-div">
-//     <span>Profile Update Counter:</span>
-//     <span id="profile-counter">0</span>
-// </div>
-
 const updateButton = document.getElementById('update-card');
 const toggelThemeButton = document.getElementById('toggle-theme');
 
@@ -64,6 +44,7 @@ updateButton.addEventListener('click', () => {
 
 });
 
+// Theme toggle button event listener
 toggelThemeButton.addEventListener('click', () => {
   document.body.classList.toggle('dark-theme');
 })
